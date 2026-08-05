@@ -64,6 +64,12 @@ class FlxTypeText extends FlxText
 	public var prefix:String = "";
 
 	/**
+	 * DO NOT CHANGE.
+	 * Is type completed or not?
+	 */
+	public var isCompleted:Bool = false;
+
+	/**
 	 * Whether or not to erase this message when it is complete.
 	 */
 	public var autoErase:Bool = false;
@@ -205,6 +211,7 @@ class FlxTypeText extends FlxText
 			delay = Delay;
 		}
 
+		isCompleted = false;
 		_typing = true;
 		_erasing = false;
 		paused = false;
@@ -292,6 +299,7 @@ class FlxTypeText extends FlxText
 		_erasing = true;
 		_typing = false;
 		paused = false;
+		isCompleted = false;
 		_waiting = false;
 
 		if (Delay != null)
@@ -327,6 +335,7 @@ class FlxTypeText extends FlxText
 	{
 		text = prefix;
 		_finalText = Text;
+		isCompleted = false;
 		_typing = false;
 		_erasing = false;
 		paused = false;
@@ -355,6 +364,7 @@ class FlxTypeText extends FlxText
 	{
 		_timer = 0;
 		_typing = false;
+		isCompleted = true;
 
 		if (useDefaultSound)
 		{
