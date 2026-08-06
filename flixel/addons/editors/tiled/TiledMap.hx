@@ -3,7 +3,7 @@ package flixel.addons.editors.tiled;
 import flixel.util.FlxColor;
 import flixel.util.typeLimit.OneOfTwo;
 import haxe.io.Path;
-import openfl.Assets;
+import openfl.utils.Assets;
 
 using StringTools;
 

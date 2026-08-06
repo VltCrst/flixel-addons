@@ -11,7 +11,7 @@ import flixel.system.FlxAssets.FlxTilemapGraphicAsset;
 import flixel.tile.FlxTilemap;
 import flixel.util.FlxArrayUtil;
 import haxe.Json;
-import openfl.Assets;
+import openfl.utils.Assets;
 
 using StringTools;
 using flixel.addons.editors.ogmo.FlxOgmo3Loader;

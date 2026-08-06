@@ -12,7 +12,7 @@ import flixel.util.FlxAxes;
 import flixel.util.FlxColor;
 import flixel.util.FlxDirectionFlags;
 import haxe.xml.Parser;
-import openfl.Assets;
+import openfl.utils.Assets;
 
 using haxe.EnumTools;
 

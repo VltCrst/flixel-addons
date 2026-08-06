@@ -1,7 +1,7 @@
 package flixel.addons.editors.spine.texture;
 
 import flixel.graphics.FlxGraphic;
-import openfl.Assets;
+import openfl.utils.Assets;
 import openfl.display.BitmapData;
 import spinehaxe.atlas.AtlasPage;
 import spinehaxe.atlas.AtlasRegion;

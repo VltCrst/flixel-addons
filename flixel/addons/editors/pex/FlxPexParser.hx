@@ -6,7 +6,7 @@ import flixel.FlxG;
 import flixel.system.FlxAssets.FlxGraphicAsset;
 import flixel.util.FlxColor;
 import haxe.xml.Parser;
-import openfl.Assets;
+import openfl.utils.Assets;
 import openfl.display.BlendMode;
 import haxe.xml.Access;
 

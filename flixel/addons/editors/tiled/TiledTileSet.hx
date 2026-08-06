@@ -2,7 +2,7 @@ package flixel.addons.editors.tiled;
 
 import openfl.geom.Rectangle;
 import flixel.util.typeLimit.OneOfTwo;
-import openfl.Assets;
+import openfl.utils.Assets;
 import openfl.utils.ByteArray;
 import haxe.io.Path;
 import haxe.xml.Access;

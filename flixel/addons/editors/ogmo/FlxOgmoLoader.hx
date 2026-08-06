@@ -5,7 +5,7 @@ import flixel.math.FlxRect;
 import flixel.system.FlxAssets.FlxTilemapGraphicAsset;
 import flixel.tile.FlxTilemap;
 import haxe.xml.Parser;
-import openfl.Assets;
+import openfl.utils.Assets;
 import haxe.xml.Access;
 
 /**

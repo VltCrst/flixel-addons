@@ -17,7 +17,7 @@ import flixel.math.FlxRect;
 import flixel.util.FlxColor;
 import flixel.util.FlxDestroyUtil;
 import haxe.ds.ObjectMap;
-import openfl.Assets;
+import openfl.utils.Assets;
 import openfl.Vector;
 import openfl.display.BitmapData;
 import openfl.display.BlendMode;
